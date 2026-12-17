@@ -1,94 +1,21 @@
-# Landing page - Revive BrickGames
+THE BRICK GAME ARCHIVE — project files
 
-This is a hybrid of a landing page and a passionate proposal to revive brickgames, a nostalgic game machine that was part of my childhood. I made this in order to improve and showcase my coding skills by building projects. 
+Files
+- index.html: single-page archive / editorial-style website
+- style.css: responsive visual design and layout
+- script.js: mobile navigation and current-section navigation state
 
-## Table of contents
+How to run
+1. Keep all three files in the same folder.
+2. Open index.html in a browser, or use a local development server.
+3. The site uses Google Fonts over the internet. If unavailable, system fallbacks are used.
 
-- [Overview](#overview)
-  - [The challenge](#the-challenge)
-  - [Links](#links)
-- [My process](#my-process)
-  - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
-- [Author](#author)
+Research and attribution
+The page distinguishes the Brick Game family of dedicated handheld LCD games from the original Tetris game. The Tetris date is used as historical context, not as the release date of Brick Game hardware. Early E-Star model dates are described as approximate and attributed to a community wiki and collector inventory. Later menu/firmware notes are attributed to the community-maintained Retro Consoles Wiki. See the Sources section in the page for direct links.
 
-## Overview
+Design notes
+- The handheld illustration is original inline SVG artwork and is explicitly labelled as an interpretive composite, not a specific model.
+- Model specifications are described as common traits rather than universal specifications.
+- “Games in 1” labels are not treated as verified counts of unique games.
+- Fictional team members, contact details, release milestones, product guarantees and roadmap promises have been removed.
 
-### What i had to build
-
-Users should be able to:
-
-- View the optimal layout for the site depending on their device's screen size
-- Interact with the page while navigating
-- Have some cool visuals and have fun while touring the site
-
-### Links
-
-- Code repo :  [Repository](https://github.com/rayaatta/Brick-games)
-- Live Site URL: [Brick game](https://rayaatta.github.io/Brick-games/)
-
-## My process
-
-### Built with
-
-- Semantic HTML5 markup
-- CSS custom properties
-- Flexbox
-- CSS Grid
-- Mobile-first workflow
-- CSS BEM methodology
-- Javascript
-### Screenshot
-![Screenshot of the BrickGames landing page showing a responsive design with a grid-patterned background, navigation menu, hero section featuring the classic brick game aesthetic, and a timeline displaying the evolution of brick games with branching connections and circular nodes. The page demonstrates mobile-first responsive layout with warm brown tones and nostalgic retro styling.](./images/screenshot.png)
-
-### What I learned
-
-I got a chance to use some cool CSS to create a backgroundthat looks like a net to bring out the brickgame feel and I am definitely going to use it again.
-here's the code
-
-```css
-
-  background-image: linear-gradient(#ffffff20 1px, transparent 1px),
-    linear-gradient(90deg, #ffffff20 1px, transparent 1px);
-  background-size: 30px 40px;
-```
-I also learnt managed to create this branching time line(like a tree that branches as you go down to different sections) which was a lot of hardwork,counting pixels but it worked out in the end.
-
-To create the main tree
-```css
-
-.history__main::after {
-  content: " ";
-  background-image: linear-gradient(45deg, #9d7415, transparent, #9d7415);
-  width: 6px;
-  height: 100%;
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 13px;
-  z-index: -1;
-}
-```
-
-To create a branch on the tree time line 
-```css
-.history__main__card::after {
-  content: "";
-  background: var(--bg1);
-  width: 16px;
-  height: 16px;
-  position: absolute;
-  top: -3px;
-  left: -41px;
-  border-radius: 50%;
-  border: 2px solid var(--primary-text);
-  z-index: 1;
-}
-```
-I'm definitely going to be using this design technique more often.
-
-
-## Author
-
-- Frontend Mentor - [@rayaatta](https://www.frontendmentor.io/profile/rayaatta)
-- My portfolio - [Rayaatta](https://rayaatta.github.io/My-portfolio/)
